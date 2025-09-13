@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GearGrid</title>
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Link Swiper's CSS that html  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<link rel="stylesheet" type="text/css" href="css/style.css">
+
+
+<body>
+    <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+
+        <header>
+            <div class="logo">
+                <img src="img/logo1.png" class="logo">
+            </div>
+            <div class="menu__bar">
+                <ul class="main__menu">
+                    <li class="menu__item">
+                        <a href="index.html">APPLE<i class="fa fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="mac.html">Macbook</a></li>
+                            <li><a href="airpods.html">Air pod</a></li>
+
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="main__menu">
+                    <li class="menu__item">
+                        <a href="index.html">Dell<i class="fa fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="dellxps.html">XPS</a></li>
+                            <li><a href="dellalienware.html">Alienware</a></li>
+
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="main__menu">
+                    <li class="menu__item">
+                        <a href="index.html">LENOVO<i class="fa fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="thinkpadx1.html">Thinkpad X1</a></li>
+                            <li><a href="thinkpadz.html">Thinkpad z</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="main__menu">
+                    <li class="menu__item">
+                        <a href="index.html">HP<i class="fa fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="hpprobook.html">HP Probook</a></li>
+                            <li><a href="hpelitebook.html">HP Elitebook</a></li>
+
+                        </ul>
+                    </li>
+                </ul>
+
+            </div>
+        </header>
+        <main>
+            <swiper-container class="mySwiper" pagination="true" pagination-clickable="true" navigation="true"
+                space-between="30" centered-slides="true" autoplay-delay="2500" autoplay-disable-on-interaction="false">
+                <swiper-slide><img src="img/backimage.jpg"></swiper-slide>
+                <swiper-slide><img src="img/backimage2.jpg"></swiper-slide>
+                <swiper-slide><img src="img/backimage3.jpg"></swiper-slide>
+
+            </swiper-container>
+        </main>
+        <footer>
+
+            <div class="footer__box">
+                <h3 class="footer__title">Contact Us</h3>
+                <ul class="footer__list">
+                    <p class="address">Address : Timecity jewellary mall 4th floor, corner of kyuntaw, Kamaryut downtown
+                    </p>
+                    <p class="address">Phone : 09753121390</p>
+                    <p class="address">Email : pagemyanmar.com</p>
+                </ul>
+                <ul class="social__list">
+                    <li class="social__item">
+                        <a href="https://www.facebook.com/mm/" class="social__link facebook"><i
+                                class="fab fa-facebook"></i></a>
+                    </li>
+                    <li class="social__item">
+                        <a href="https://youtube.com/" class="social__link youtube">
+                            <i class="fab fa-youtube"></i></a>
+                    </li>
+                    <li class="social__item">
+                        <a href="https://www.twitter.com/" class="social__link twitter"><i class="fab fa-twitter"></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer__box">
+                <h3 class="footer__title">PAYMENT Methods</h3>
+                <ul class="social__list">
+                    <li class="social__item">
+                        <a href="https://www.kbzpay.com/en/"><img src="img/kpay.png" class="social__link kpay"></a>
+                    </li>
+                    <li class="social__item">
+                        <a href="https://wavemoney.com.mm/"><img src="img/wave.png" class="social__link wave"></a>
+                    </li>
+                    <li class="social__item">
+                        <a href="https://ayapay.com/"><img src="img/aya.png" class="social__link aya"></a>
+                    </li>
+                    <li class="social__item">
+                        <a href="https://myanmar.visa.com/pay-with-visa/find-a-card/credit-cards.html"> <img
+                                src="img/visa.png" class="social__link visa"></a>
+                    </li>
+                    <li class="social__item">
+                        <a href="https://www.uab.com.mm/cards/"><img src="img/uab.png" class="social__link uab"></a>
+                    </li>
+                </ul>
+            </div>
+
+
+        </footer>
+
+
+
+    </div>
+    <footer1>
+        <h3 class="credit">© 2025 Laptop Sales. All right reserved.</h3>
+    </footer1>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+            },
+            loop: true,
+
+            // grabCursor
+            // slidesPerView: 4,
+            // centeredSlides: true,
+            // spaceBetween: 30,
+            // grabCursor: true,
+            // pagination: {
+            //     el: ".swiper-pagination",
+            //     clickable: true,
+            // },
+
+
+            // // auto play
+            // spaceBetween: 30,
+            // centeredSlides: true,
+            // autoplay: {
+            //     delay: 1500,
+            //     disableOnInteraction: false,
+            // },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+
+
+            // slide perview
+            // slidesPerView: 3,
+            // spaceBetween: 30,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                dynamicBullets: true,
+            },
+        });
+
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 100,
+            delay: 100
+        });
+    </script>
+</body>
+
+</html>
